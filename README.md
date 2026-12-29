@@ -30,5 +30,5 @@ npm run dev
 | user | U$er2026!Secure | USER |
 | admin | Adm1n2026!Secure | ADMIN |
 
-## Vulnérabilités déjà identifiées (Personne 1 - Authentification/Sessions)
+## Vulnérabilités déjà identifiées
 Voir rapport d'audit — clé JWT faible, pas de claim de rôle, identifiants faibles, pas de rate-limiting, CORS mal configuré, coût bcrypt faible.
